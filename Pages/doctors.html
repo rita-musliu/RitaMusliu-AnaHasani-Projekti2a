@@ -1,42 +1,176 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Medinova Polyclinic</title>
-    <link rel="stylesheet" href="CSS/style.css">
-    <link rel="stylesheet" href="CSS/doctors.css">
-</head>
-<body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Our Doctors | MediNova</title>
+
+    <link rel="stylesheet" href="../CSS/style.css" />
+    <link rel="stylesheet" href="../CSS/doctors.css" />
+  </head>
+  <body>
     <header class="site-header">
-        <a class="logo" href="index.html">
-            <span class="logo-plus">+</span>
-            <span class="logo-text"><strong>MediNova</strong><small>Polyclinic</small></span>
-        </a>
-        <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">&#9776;</button>
+      <a class="logo" href="../index.html">
+        <span class="logo-plus">+</span>
+        <span class="logo-text">
+          <strong>MediNova</strong>
+          <small>Polyclinic</small>
+        </span>
+      </a>
 
-        <nav class="main-nav" id="mainNav">
-            <a href="index.html">Home</a>
-            <a href="Pages/about.html">About Us</a>
-            <a href="Pages/departments.html">Departments <img class="down-arrow" src="images/down-arrow.png" alt=""></a>
-            <a class="active" href="Pages/doctors.html">Doctors</a>
-            <a href="Pages/services.html">Services</a>
-            <a href="Pages/contact.html">Contact</a>
-        </nav>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">
+        ☰
+      </button>
 
-        <div class="header-actions">
-            <button class="language-button">EN <img class="down-arrow" src="images/down-arrow.png" alt=""><button>
-            <a href="Pages/login.html" class="button button-light">Log In</a>
-            <a href="Pages/register.html" class="button button-light">Register</a>
-            <a href="Pages/appointments.html" class="button button-dark header-appointment">Book an Appointment</a> 
-        </div>
+      <nav class="main-nav" id="mainNav">
+        <a class="" href="../index.html">Home</a>
+        <a class="" href="about.html">About Us</a>
+        <a class="" href="departments.html">Departments</a>
+        <a class="active" href="doctors.html">Doctors</a>
+        <a class="" href="services.html">Services</a>
+        <a class="" href="contact.html">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="account-link" href="login.html">Sign In</a>
+        <a class="account-link" href="register.html">Register</a>
+        <a
+          class="button button-dark header-appointment"
+          href="appointments.html"
+          >▣ Book an Appointment</a
+        >
+      </div>
     </header>
 
-
     <main>
+      <section class="page-hero">
+        <div class="hero-copy">
+          <p class="eyebrow">OUR MEDICAL TEAM</p>
+          <h1>Meet Our<br />Medical Specialists</h1>
+          <p>
+            Get to know the professionals behind your care. Our doctors combine
+            experience, knowledge and a patient-first approach.
+          </p>
+        </div>
+        <div class="page-hero-image">
+          <img src="../images/specialists1.avif" alt="specialists" />
+        </div>
+      </section>
 
+      <section class="content-section section-container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">FIND A SPECIALIST</p>
+            <h2>Our Doctors</h2>
+          </div>
+
+          <span class="pill">Experienced Medical Team</span>
+        </div>
+
+        <div class="filter-bar">
+          <input
+            class="input"
+            id="doctorSearch"
+            placeholder="Search by doctor name..."
+            style="max-width: 330px"
+          />
+
+          <select id="doctorDepartment" style="max-width: 230px">
+            <option value="">All Departments</option>
+            <option>Cardiology</option>
+            <option>Dermatology</option>
+            <option>Neurology</option>
+            <option>Gynecology</option>
+          </select>
+        </div>
+
+        <div class="card-grid" id="doctorsGrid"></div>
+
+        <p id="noDoctors" class="muted" style="display: none; margin-top: 20px">
+          No doctors match your search.
+        </p>
+      </section>
+
+      <section class="cta-strip section-container">
+        <div>
+          <h3>Not sure which specialist you need?</h3>
+          <p>Our team can help you choose the right department.</p>
+        </div>
+
+        <a class="button button-dark" href="contact.html">Contact Us</a>
+      </section>
     </main>
 
+    <footer class="site-footer">
+      <div class="footer-main section-container">
+        <div class="footer-brand">
+          <a class="logo footer-logo" href="../index.html">
+            <span class="logo-plus">+</span>
+            <span class="logo-text">
+              <strong>MediNova</strong>
+              <small>Polyclinic</small>
+            </span>
+          </a>
 
-</body>
+          <p>
+            A modern polyclinic offering comprehensive, patient-centered
+            healthcare across multiple specialties.
+          </p>
+        </div>
+
+        <div class="footer-column">
+          <h4>Quick Links</h4>
+          <a href="../index.html">Home</a>
+          <a href="about.html">About Us</a>
+          <a href="departments.html">Departments</a>
+          <a href="doctors.html">Doctors</a>
+          <a href="services.html">Services</a>
+          <a href="contact.html">Contact</a>
+        </div>
+
+        <div class="footer-column">
+          <h4>Contact Us</h4>
+          <p>☎ +383 44 123 456</p>
+          <p>✉ info@medinova.com</p>
+          <p>⌖ Rr. Nëna Terezë 45,<br />Prishtinë, Kosovë</p>
+        </div>
+
+        <div class="footer-column hours-column">
+          <h4>Working Hours</h4>
+          <p>
+            <span>Mon — Fri</span>
+            <span>08:00 — 20:00</span>
+          </p>
+          <p>
+            <span>Saturday</span>
+            <span>08:00 — 16:00</span>
+          </p>
+          <p>
+            <span>Sunday</span>
+            <span>Closed</span>
+          </p>
+        </div>
+
+        <a class="map-card" href="contact.html">
+          <span class="map-lines"></span>
+          <span class="map-pin">●</span>
+          <strong>View on Map</strong>
+        </a>
+      </div>
+
+      <div class="footer-bottom section-container">
+        <span>© 2026 MediNova Polyclinic. All rights reserved.</span>
+
+        <div>
+          <a href="login.html">Patient Account</a> |
+          <a href="#">Privacy Policy</a> |
+          <a href="#">Terms of Use</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="../JS/common.js"></script>
+    <script src="../JS/doctors-data.js"></script>
+    <script src="../JS/doctors.js"></script>
+  </body>
 </html>
