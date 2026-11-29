@@ -4,39 +4,197 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Medinova Polyclinic</title>
-    <link rel="stylesheet" href="CSS/style.css">
-    <link rel="stylesheet" href="CSS/contact.css">
+    <link rel="stylesheet" href="../CSS/style.css">
+    <link rel="stylesheet" href="../CSS/contact.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
     <header class="site-header">
-        <a class="logo" href="index.html">
+        <a class="logo" href="../index.html">
             <span class="logo-plus">+</span>
             <span class="logo-text"><strong>MediNova</strong><small>Polyclinic</small></span>
         </a>
         <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">&#9776;</button>
 
         <nav class="main-nav" id="mainNav">
-            <a href="index.html">Home</a>
-            <a href="Pages/about.html">About Us</a>
-            <a href="Pages/departments.html">Departments <img class="down-arrow" src="images/down-arrow.png" alt=""></a>
-            <a href="Pages/doctors.html">Doctors</a>
-            <a href="Pages/services.html">Services</a>
-            <a class="active" href="Pages/contact.html">Contact</a>
+            <a href="../index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="departments.html">Departments <img class="down-arrow" src="../images/down-arrow.png" alt=""></a>
+            <a href="doctors.html">Doctors</a>
+            <a href="services.html">Services</a>
+            <a class="active" href="contact.html">Contact</a>
         </nav>
 
         <div class="header-actions">
-            <button class="language-button">EN <img class="down-arrow" src="images/down-arrow.png" alt=""><button>
-            <a href="Pages/login.html" class="button button-light">Log In</a>
-            <a href="Pages/register.html" class="button button-light">Register</a>
-            <a href="Pages/appointments.html" class="button button-dark header-appointment">Book an Appointment</a> 
+            <button class="language-button">EN <img class="down-arrow" src="../images/down-arrow.png" alt=""><button>
+            <a href="login.html" class="button button-light">Log In</a>
+            <a href="register.html" class="button button-light">Register</a>
+            <a href="appointments.html" class="button button-dark header-appointment">Book an Appointment</a> 
         </div>
     </header>
 
 
-    <main>
+<main>
+        <section class="page-hero">
+            <div class="hero-copy">
+                <p class="eyebrow">CONTACT MEDINOVA</p>
+                <h1>Get in Touch<br>with MediNova</h1>
+                <p>Have a question or need help arranging a visit? Our team is ready to assist you.</p>
+            </div>
 
+            <img class="page-hero-image" src="../images/reception.png" alt="MediNova reception">
+        </section>
+
+        <section class="content-section section-container">
+            <div class="card-grid">
+                <article class="info-card">
+                    <div class="icon-box">⌖</div>
+                    <h3>Visit Us</h3>
+                    <p>Rr. Nëna Terezë 45, Prishtinë, Kosovë</p>
+                </article>
+
+                <article class="info-card">
+                    <div class="icon-box">✉</div>
+                    <h3>Email Us</h3>
+                    <p>info@medinova.com</p>
+                </article>
+
+                <article class="info-card">
+                    <div class="icon-box">☎</div>
+                    <h3>Call Us</h3>
+                    <p>+383 44 123 456</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="content-section" style="background:#f6fafd">
+            <div class="section-container two-column">
+                <div class="panel">
+                    <p class="eyebrow">SEND US A MESSAGE</p>
+                    <h2>We'd Like to Hear From You</h2>
+
+                    <form id="contactForm">
+                        <div class="form-grid">
+                            <div class="form-field">
+                                <label for="contactName">Full Name</label>
+                                <input class="input" id="contactName" required>
+                            </div>
+
+                            <div class="form-field">
+                                <label for="contactEmail">Email Address</label>
+                                <input class="input" id="contactEmail" type="email" required>
+                            </div>
+
+                            <div class="form-field full">
+                                <label for="contactSubject">Subject</label>
+                                <input class="input" id="contactSubject" required>
+                            </div>
+
+                            <div class="form-field full">
+                                <label for="contactMessage">Your Message</label>
+                                <textarea id="contactMessage" required></textarea>
+                            </div>
+                        </div>
+
+                        <div class="form-actions">
+                            <button class="button button-dark">Send Message</button>
+                        </div>
+
+                        <div class="notice" id="contactNotice">
+                            Your message has been prepared. This demo does not send messages to a real server.
+                        </div>
+                    </form>
+                </div>
+
+                <div>
+                    <div class="map-placeholder" style="background-image: url(../images/map-placeholder.png);">
+
+                    </div>
+
+                    <div class="panel" style="margin-top:15px">
+                        <h3>Working Hours</h3>
+                        <ul class="check-list">
+                            <li>Monday – Friday: 08:00 – 20:00</li>
+                            <li>Saturday: 08:00 – 16:00</li>
+                            <li>Sunday: Closed</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="content-section section-container">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">COMMON QUESTIONS</p>
+                    <h2>Frequently Asked Questions</h2>
+                </div>
+            </div>
+
+            <div class="two-column">
+                <div id="faqList">
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            How can I book an appointment?
+                            <span>＋</span>
+                        </button>
+                        <div class="faq-answer">
+                            Use our online appointment page to select a department, doctor, date and time.
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            What should I bring to my visit?
+                            <span>＋</span>
+                        </button>
+                        <div class="faq-answer">
+                            Bring any relevant medical records, test results and identification documents.
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            Can I contact a specific department?
+                            <span>＋</span>
+                        </button>
+                        <div class="faq-answer">
+                            Yes. Contact our reception team and they can direct your question to the appropriate department.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="cta-strip" style="margin:0;display:block">
+                    <h3>Ready to Schedule a Visit?</h3>
+                    <p>Book an appointment with our specialists.</p>
+                    <a class="button button-dark" href="appointments.html" style="margin-top:15px">Book an Appointment</a>
+                </div>
+            </div>
+        </section>
     </main>
 
+
+    <footer class="site-footer">
+        <div class="footer-main section-container">
+            <div class="footer-brand">
+                <a class="logo footer-logo" href="../index.html"><span class="logo-plus">+</span><span class="logo-text"><strong>MediNova</strong><small>Polyclinic</small></span></a>
+                <p>A modern polyclinic offering comprehensive, patient-centered healthcare across multiple specialties.</p>
+                <div class="social-links"><a href="#">◎</a><a href="#">f</a><a href="#">in</a></div>
+            </div>
+            <div class="footer-column"><h4>Quick Links</h4><a href="../index.html">Home</a><a href="about.html">About Us</a><a href="departments.html">Departments</a><a href="doctors.html">Doctors</a><a href="services.html">Services</a><a href="departments.html">Laboratory</a></div>
+            <div class="footer-column"><h4>Contact Us</h4><p>☎ +383 44 123 456</p><p>✉ info@medinova.com</p><p>⌖ Rr. Nëna Terezë 45,<br>Prishtinë, Kosovë</p></div>
+            <div class="footer-column hours-column"><h4>Working Hours</h4><p><span>◷ Mon — Fri</span><span>08:00 — 20:00</span></p><p><span>Saturday</span><span>08:00 — 16:00</span></p><p><span>Sunday</span><span>Closed</span></p></div>
+            <a class="map-card" href="contact.html"><span class="map-lines"></span><span class="map-pin">●</span><strong>View on Map</strong></a>
+        </div>
+        <div class="footer-bottom section-container"><span>© 2026 MediNova Polyclinic. All rights reserved.</span><div><a href="#">Privacy Policy</a> | <a href="#">Terms of Use</a> | <a href="#">Cookie Settings</a></div></div>
+    </footer>
+
+    <script src="../JS/contact.js"></script>
+    <script src="../JS/common.js"></script>
 
 </body>
 </html>
