@@ -5,6 +5,13 @@ const doctors = [
     specialty: "Cardiologist",
     department: "Cardiology",
     image: "../images/arbenKrasniqi.jpg",
+    bio: "Heart health, preventive cardiology and cardiovascular risk assessment.",
+    expertise: [
+      "Heart health",
+      "Preventive cardiology",
+      "Cardiovascular risk assessment",
+    ],
+    schedule: "Monday, Wednesday, Friday · 08:00 - 14:00",
   },
   {
     slug: "elira-dervishi",
@@ -12,6 +19,9 @@ const doctors = [
     specialty: "Dermatologist",
     department: "Dermatology",
     image: "../images/eliraDervishi.avif",
+    bio: "Skin health, clinical dermatology and treatment planning.",
+    expertise: ["Skin health", "Clinical dermatology", "Treatment planning"],
+    schedule: "Monday, Tuesday, Thursday · 09:00 - 15:00",
   },
   {
     slug: "gentian-hasani",
@@ -19,6 +29,13 @@ const doctors = [
     specialty: "Neurologist",
     department: "Neurology",
     image: "../images/gentianHasani.jpg",
+    bio: "Neurological assessment, headache care and nervous system conditions.",
+    expertise: [
+      "Neurological assessment",
+      "Headache care",
+      "Nervous system conditions",
+    ],
+    schedule: "Tuesday, Wednesday, Friday · 10:00 - 16:00",
   },
   {
     slug: "loreta-shala",
@@ -26,5 +43,12 @@ const doctors = [
     specialty: "Gynecologist",
     department: "Gynecology",
     image: "../images/loretaShala.jpg",
+    bio: "Women's health, preventive examinations and gynecological care.",
+    expertise: [
+      "Women's health",
+      "Preventive examinations",
+      "Gynecological care",
+    ],
+    schedule: "Monday, Thursday, Saturday · 08:00 - 14:00",
   },
 ];
