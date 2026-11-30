@@ -1,0 +1,81 @@
+.page-hero {
+  background: #eaf5fc;
+  min-height: 230px;
+  padding: 42px 5%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 35px;
+  overflow: hidden;
+}
+.page-hero .hero-copy {
+  max-width: 570px;
+}
+.page-hero h1 {
+  font-size: 34px;
+  line-height: 1.15;
+  margin: 8px 0 12px;
+}
+.page-hero p:not(.eyebrow) {
+  color: #62778b;
+  line-height: 1.7;
+  max-width: 540px;
+}
+.page-hero-image {
+  height: 282px;
+  background-color: #edf6fd;
+  clip-path: polygon(15% 0, 100% 0, 100% 100%, 0 100%);
+}
+
+.page-hero-image img {
+  width: 100%;
+  height: 100%;
+  min-height: 282px;
+  object-fit: cover;
+}
+
+.breadcrumb {
+  font-size: 11px;
+  color: #6b8297;
+  margin-bottom: 12px;
+}
+.breadcrumb a {
+  color: #1689c8;
+}
+.content-section {
+  padding: 48px 0;
+}
+.two-column {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 22px;
+  align-items: start;
+}
+.muted {
+  color: #6c8194;
+  line-height: 1.7;
+}
+.panel {
+  padding: 22px;
+}
+.panel h2,
+.panel h3 {
+  margin-bottom: 14px;
+}
+.check-list {
+  list-style: none;
+  display: grid;
+  gap: 10px;
+  margin-top: 15px;
+}
+.check-list li {
+  font-size: 12px;
+  color: #536d83;
+  line-height: 1.5;
+}
+.check-list li:before {
+  content: "✓";
+  color: #1689c8;
+  font-weight: bold;
+  margin-right: 9px;
+}
