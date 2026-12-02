@@ -24,16 +24,21 @@
   line-height: 1.55;
 }
 .departments-hero-image {
+  width: 70%;
   height: 282px;
+  margin-left: auto;
+  overflow: hidden;
   background-color: #edf6fd;
-  clip-path: polygon(15% 0, 100% 0, 100% 100%, 0 100%);
 }
 
 .departments-hero-image img {
+  display: block;
   width: 100%;
+  max-width: none;
   height: 100%;
-  min-height: 282px;
   object-fit: cover;
+  object-position: center;
+  clip-path: polygon(15% 0, 100% 0, 100% 100%, 0 100%);
 }
 .department-list {
   padding-top: 30px;

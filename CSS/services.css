@@ -1,15 +1,17 @@
 .page-hero {
   background: #eaf5fc;
-  min-height: 230px;
-  padding: 42px 5%;
+  min-height: 282px;
+  padding: 0;
   display: flex;
-  align-items: center;
+  align-items: stretch;
   justify-content: space-between;
   gap: 35px;
   overflow: hidden;
 }
 .page-hero .hero-copy {
   max-width: 570px;
+  align-self: center;
+  padding: 42px 0 42px 5%;
 }
 .page-hero h1 {
   font-size: 34px;
@@ -22,16 +24,22 @@
   max-width: 540px;
 }
 .services-hero-image {
-  height: 282px;
-  background-color: #edf6fd;
-  clip-path: polygon(15% 0, 100% 0, 100% 100%, 0 100%);
+  flex: 0 0 56%;
+  min-height: 282px;
+  position: relative;
+  overflow: hidden;
 }
 
 .services-hero-image img {
+  position: absolute;
+  inset: 0;
+  display: block;
   width: 100%;
+  max-width: none;
   height: 100%;
-  min-height: 282px;
   object-fit: cover;
+  object-position: center;
+  clip-path: polygon(15% 0, 100% 0, 100% 100%, 0 100%);
 }
 .content-section {
   padding: 48px 0;
@@ -53,7 +61,7 @@
   margin-top: 28px;
 }
 
-/* Kartat e shërbimeve dhe kartat "How it works" */
+/* Kartat e sherbimeve dhe kartat "How it works" */
 .service-card,
 .info-card {
   background: #ffffff;
