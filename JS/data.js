@@ -19,7 +19,7 @@ const departments = [
     ],
     doctorSlug: "arben-krasniqi",
     doctorName: "Dr. Arben Krasniqi",
-    image: "../images/cardiology.jpg",
+    image: "../images/cardiology.png",
   },
   {
     slug: "dermatology",
@@ -36,7 +36,7 @@ const departments = [
     ],
     doctorSlug: "elira-dervishi",
     doctorName: "Dr. Elira Dervishi",
-    image: "../images/dermatology.jpg",
+    image: "../images/dermatology.png",
   },
   {
     slug: "gynecology",
@@ -58,7 +58,7 @@ const departments = [
     ],
     doctorSlug: "loreta-shala",
     doctorName: "Dr. Loreta Shala",
-    image: "../images/gynecology.jpg",
+    image: "../images/genycology.png",
   },
   {
     slug: "pediatrics",
@@ -80,7 +80,7 @@ const departments = [
     ],
     doctorSlug: null,
     doctorName: "Pediatrics Team",
-    image: "../images/pediatrics.jpg",
+    image: "../images/pediatrics.png",
   },
   {
     slug: "neurology",
@@ -102,7 +102,7 @@ const departments = [
     ],
     doctorSlug: "gentian-hasani",
     doctorName: "Dr. Gentian Hasani",
-    image: "../images/neurology.jpg",
+    image: "../images/neurology.png",
   },
   {
     slug: "orthopedics",
@@ -124,7 +124,7 @@ const departments = [
     ],
     doctorSlug: null,
     doctorName: "Orthopedics Team",
-    image: "../images/orthopedics.jpg",
+    image: "../images/orthopedics.png",
   },
   {
     slug: "ophthalmology",
@@ -141,7 +141,7 @@ const departments = [
     ],
     doctorSlug: null,
     doctorName: "Ophthalmology Team",
-    image: "../images/ophthalmology.jpg",
+    image: "../images/ophthalmology.png",
   },
   {
     slug: "dentistry",
@@ -163,7 +163,7 @@ const departments = [
     ],
     doctorSlug: null,
     doctorName: "Dentistry Team",
-    image: "../images/dentistry.jpg",
+    image: "../images/dentistry.png",
   },
   {
     slug: "endocrinology",
@@ -185,7 +185,7 @@ const departments = [
     ],
     doctorSlug: null,
     doctorName: "Endocrinology Team",
-    image: "../images/endocrinology.jpg",
+    image: "../images/endocrinology.png",
   },
   {
     slug: "urology",
@@ -207,7 +207,7 @@ const departments = [
     ],
     doctorSlug: null,
     doctorName: "Urology Team",
-    image: "../images/urology.jpg",
+    image: "../images/urology.png",
   },
   {
     slug: "general-medicine",
@@ -229,7 +229,7 @@ const departments = [
     ],
     doctorSlug: null,
     doctorName: "General Medicine Team",
-    image: "../images/general-medicine.jpg",
+    image: "../images/general.png",
   },
   {
     slug: "laboratory",
@@ -246,6 +246,6 @@ const departments = [
     services: ["Blood tests", "Urine tests", "Hormone panels", "Biochemistry"],
     doctorSlug: null,
     doctorName: "Laboratory Team",
-    image: "../images/laboratory.jpg",
+    image: "../images/laboratory.png",
   },
 ];
