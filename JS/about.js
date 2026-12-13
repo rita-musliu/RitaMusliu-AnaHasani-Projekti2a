@@ -9,13 +9,10 @@
     const originalImages = Array.from(facilityTrack.children);
     const imageCount = originalImages.length;
     const cloneCount = 3;
-
-    // Clone the last three images and place them before the originals
     const lastClones = originalImages
         .slice(-cloneCount)
         .map(img => img.cloneNode(true));
 
-    // Clone the first three images and place them after the originals
     const firstClones = originalImages
         .slice(0, cloneCount)
         .map(img => img.cloneNode(true));
@@ -79,7 +76,6 @@
         moveCarousel(false);
     });
 
-    // Initial positioning
     moveCarousel(false);
 
 })();
