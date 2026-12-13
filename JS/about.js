@@ -4,53 +4,82 @@
     const facilityNext = document.getElementById("facilityNext");
     const facilityPrev = document.getElementById("facilityPrev");
 
-    if (!facilityTrack || !facilityNext || !facilityPrev) {
-        console.error("MediNova carousel: Elements not found.");
-        return;
-    }
+    if (!facilityTrack || !facilityNext || !facilityPrev) return;
 
-    const images = Array.from(facilityTrack.querySelectorAll("img"));
+    const originalImages = Array.from(facilityTrack.children);
+    const imageCount = originalImages.length;
+    const cloneCount = 3;
 
-    let currentIndex = 0;
+    // Clone the last three images and place them before the originals
+    const lastClones = originalImages
+        .slice(-cloneCount)
+        .map(img => img.cloneNode(true));
 
-    function getVisibleCount() {
+    // Clone the first three images and place them after the originals
+    const firstClones = originalImages
+        .slice(0, cloneCount)
+        .map(img => img.cloneNode(true));
+
+    lastClones.forEach(img => facilityTrack.prepend(img));
+    firstClones.forEach(img => facilityTrack.append(img));
+
+    let currentIndex = cloneCount;
+    let isMoving = false;
+
+    function getVisibleFacilities() {
         if (window.innerWidth <= 600) return 1;
         if (window.innerWidth <= 900) return 2;
         return 3;
     }
 
-    function moveCarousel() {
-        const visible = getVisibleCount();
-        const maxIndex = Math.max(0, images.length - visible);
-
-        currentIndex = Math.max(0, Math.min(currentIndex, maxIndex));
-
+    function moveCarousel(animate = true) {
+        const images = facilityTrack.querySelectorAll("img");
         const imageWidth = images[0].getBoundingClientRect().width;
         const gap = parseFloat(getComputedStyle(facilityTrack).gap) || 0;
+
+        facilityTrack.style.transition = animate
+            ? "transform 0.5s ease-in-out"
+            : "none";
 
         facilityTrack.style.transform =
             `translateX(-${currentIndex * (imageWidth + gap)}px)`;
     }
 
+    facilityTrack.addEventListener("transitionend", () => {
+        if (currentIndex >= imageCount + cloneCount) {
+            currentIndex = cloneCount;
+            moveCarousel(false);
+        }
+
+        if (currentIndex < cloneCount) {
+            currentIndex = imageCount + cloneCount - 1;
+            moveCarousel(false);
+        }
+
+        isMoving = false;
+    });
+
     facilityNext.addEventListener("click", () => {
-        const maxIndex = images.length - getVisibleCount();
+        if (isMoving) return;
 
-        currentIndex = currentIndex >= maxIndex ? 0 : currentIndex + 1;
-
+        isMoving = true;
+        currentIndex++;
         moveCarousel();
     });
 
     facilityPrev.addEventListener("click", () => {
-        const maxIndex = images.length - getVisibleCount();
+        if (isMoving) return;
 
-        currentIndex = currentIndex <= 0 ? maxIndex : currentIndex - 1;
-
+        isMoving = true;
+        currentIndex--;
         moveCarousel();
     });
 
-    window.addEventListener("resize", moveCarousel);
+    window.addEventListener("resize", () => {
+        moveCarousel(false);
+    });
 
-    moveCarousel();
+    // Initial positioning
+    moveCarousel(false);
 
-    console.log("MediNova carousel initialized successfully.");
 })();
